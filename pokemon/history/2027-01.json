@@ -1,0 +1,122 @@
+[
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "mega-inferno-x",
+  "price": 13600
+ },
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "mega-mega-brave",
+  "price": 7800
+ },
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "mega-mega-dream-ex",
+  "price": 10600
+ },
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "mega-mega-symphonia",
+  "price": 6800
+ },
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "sv-black-bolt",
+  "price": 21200
+ },
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "sv-heat-arena",
+  "price": 16400
+ },
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "sv-rocket-gang",
+  "price": 18600
+ },
+ {
+  "t": "2027-01-01T12:31:15+09:00",
+  "shop": "homura",
+  "variant": "sv-terastal-fes-ex",
+  "price": 16300
+ },
+ {
+  "t": "2027-01-01T15:31:18+09:00",
+  "shop": "shinsoku",
+  "variant": "mega-30th",
+  "price": 16600
+ },
+ {
+  "t": "2027-01-02T10:01:32+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-black-bolt",
+  "price": 21200
+ },
+ {
+  "t": "2027-01-02T10:01:32+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-terastal-fes-ex",
+  "price": 16400
+ },
+ {
+  "t": "2027-01-02T13:01:23+09:00",
+  "shop": "shinsoku",
+  "variant": "mega-mega-brave",
+  "price": 7900
+ },
+ {
+  "t": "2027-01-02T13:01:23+09:00",
+  "shop": "shinsoku",
+  "variant": "mega-ninja-spinner",
+  "price": 6400
+ },
+ {
+  "t": "2027-01-02T13:01:23+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-black-bolt",
+  "price": 21300
+ },
+ {
+  "t": "2027-01-02T13:01:23+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-heat-arena",
+  "price": 16500
+ },
+ {
+  "t": "2027-01-02T13:01:23+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-paradise-dragona",
+  "price": 15100
+ },
+ {
+  "t": "2027-01-02T13:01:23+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-rocket-gang",
+  "price": 18700
+ },
+ {
+  "t": "2027-01-02T13:01:23+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-white-flare",
+  "price": 20600
+ },
+ {
+  "t": "2027-01-02T17:31:28+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-super-electric-breaker",
+  "price": 23100
+ },
+ {
+  "t": "2027-01-02T17:31:28+09:00",
+  "shop": "shinsoku",
+  "variant": "sv-terastal-fes-ex",
+  "price": 16500
+ }
+]
